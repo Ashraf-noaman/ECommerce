@@ -1,8 +1,48 @@
-# ECommerce 
+# 🛒 E-Commerce App
 
-The free Next.js eCommerce template is a lite version of the NextMerce Next.js eCommerce boilerplate, designed to streamline the launch and management of your online store.
+A modern and responsive **E-Commerce web application** built with Next.js and Tailwind CSS.
+This project provides a smooth shopping experience with clean UI and fast performance.
 
-![NextMerce](https://github.com/user-attachments/assets/57155689-a756-4222-8af7-134e556acae2)
+---
+
+## 🚀 Features
+
+* 🛍️ Product listing & categories
+* 🔍 Search and filtering
+* 🛒 Shopping cart functionality
+* ❤️ Wishlist support
+* 🔐 Authentication system
+* 💳 Checkout system (UI)
+* 📱 Fully responsive design
+* ⚡ Fast performance with Next.js
+
+---
+
+## 🛠️ Tech Stack
+
+* ⚛️ Next.js
+* 🎨 Tailwind CSS
+* 🔷 TypeScript
+* 🧩 Lucide Icons
+
+---
+
+## ⚙️ Installation
+
+```bash
+git clone https://github.com/YOUR_USERNAME/YOUR_REPO.git
+cd YOUR_REPO
+npm install
+npm run dev
+```
+
+---
+
+
+
+```
+
+
 
 
 
